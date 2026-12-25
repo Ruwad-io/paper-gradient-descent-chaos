@@ -1,3 +1,5 @@
+> **This paper has moved** to https://github.com/Ruwad-io/papers/tree/main/gradient-descent-chaos. This repository is kept as a read-only archive.
+
 # Gradient descent that neither converges nor diverges: a trapping region and hyperbolic chaos, with computer-assisted proofs
 
 **Sameh Mohamed** — Ruwad, Paris, France — abonur@ruwad.io
